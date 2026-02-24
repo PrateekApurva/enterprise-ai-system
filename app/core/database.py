@@ -1,7 +1,8 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-DATABASE_URL = "postgresql://postgres:Prateek@22082001@localhost:5432/enterprise_ai_db"
+
+DATABASE_URL = "postgresql://postgres:Prateek%4022082001@localhost:5432/enterprise_ai_db"
 
 engine = create_engine(DATABASE_URL)
 
